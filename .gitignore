@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.pt
+*.joblib
+test_FD*.txt
+train_FD*.txt
+RUL_FD*.txt
+runtime/
+*.bak
+_finalize_backups/
+Finalize-AeroTwin.py
